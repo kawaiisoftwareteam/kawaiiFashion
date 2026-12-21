@@ -2,12 +2,18 @@ import { Ionicons } from "@expo/vector-icons";
 import { Image } from "expo-image";
 import { Link } from "expo-router";
 import { useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text, View, type GestureResponderEvent } from "react-native";
 import { useCart } from "../context/CartContext";
 import type { Product } from "../data/catalog";
 import { formatPrice } from "../data/catalog";
 import { colors, fonts, radius, shadows } from "../theme";
 import { IconButton } from "./Button";
+
+function keepOnCard(event: GestureResponderEvent, action: () => void) {
+  event.stopPropagation();
+  event.preventDefault();
+  action();
+}
 
 export function ProductCard({ product, wide }: { product: Product; wide?: boolean }) {
   const { add } = useCart();
@@ -34,7 +40,7 @@ export function ProductCard({ product, wide }: { product: Product; wide?: boolea
             label={saved ? "Remove from saved" : "Save"}
             variant="glass"
             size={32}
-            onPress={() => setSaved((v) => !v)}
+            onPress={(event) => keepOnCard(event, () => setSaved((v) => !v))}
             style={styles.heart}
           />
         </View>
@@ -55,7 +61,7 @@ export function ProductCard({ product, wide }: { product: Product; wide?: boolea
             label="Add to bag"
             variant="dark"
             size={32}
-            onPress={() => add(product, 1)}
+            onPress={(event) => keepOnCard(event, () => add(product, 1))}
           />
         </View>
       </Pressable>

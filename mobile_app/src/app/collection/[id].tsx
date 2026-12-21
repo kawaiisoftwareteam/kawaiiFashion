@@ -53,6 +53,6 @@ const styles = StyleSheet.create({
   heroCopy: { position: "absolute", left: 20, right: 20, bottom: 22 },
   title: { color: colors.white, fontFamily: fonts.serif, fontSize: 32 },
   sub: { marginTop: 6, color: "rgba(255,253,248,0.82)", fontFamily: fonts.sans, fontSize: 13 },
-  grid: { flexDirection: "row", flexWrap: "wrap", padding: 16, gap: 10 },
-  item: { width: "48%", flexGrow: 1 },
+  grid: { flexDirection: "row", flexWrap: "wrap", paddingHorizontal: 11, paddingTop: 16 },
+  item: { width: "50%", padding: 5 },
 });

@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useMemo, useState } from "react";
+import React, { createContext, useContext, useMemo, useRef, useState } from "react";
 import type { Product } from "../data/catalog";
 
 export type CartLine = {
@@ -23,6 +23,7 @@ const CartContext = createContext<CartContextValue | null>(null);
 export function CartProvider({ children }: { children: React.ReactNode }) {
   const [lines, setLines] = useState<CartLine[]>([]);
   const [toast, setToast] = useState<string | null>(null);
+  const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const value = useMemo<CartContextValue>(() => {
     const count = lines.reduce((sum, line) => sum + line.qty, 0);
@@ -44,7 +45,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
           return [...current, { product, qty }];
         });
         setToast(`${product.name} added to bag`);
-        setTimeout(() => setToast(null), 1800);
+        if (toastTimer.current) clearTimeout(toastTimer.current);
+        toastTimer.current = setTimeout(() => setToast(null), 2200);
       },
       setQty: (id, qty) => {
         setLines((current) =>

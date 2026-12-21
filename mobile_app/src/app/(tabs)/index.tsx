@@ -274,13 +274,12 @@ const styles = StyleSheet.create({
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
-    paddingHorizontal: 16,
-    gap: 10,
+    paddingHorizontal: 11,
     marginBottom: 32,
   },
   gridItem: {
-    width: "48%",
-    flexGrow: 1,
+    width: "50%",
+    padding: 5,
   },
   sets: {
     paddingHorizontal: 20,
@@ -350,6 +349,7 @@ const styles = StyleSheet.create({
   },
   ritual: {
     paddingHorizontal: 20,
-    paddingBottom: 12,
+    paddingTop: 4,
+    paddingBottom: 16,
   },
 });

@@ -108,10 +108,10 @@ const styles = StyleSheet.create({
   wrap: {
     flexDirection: "row",
     flexWrap: "wrap",
-    gap: 10,
+    marginHorizontal: -5,
   },
   item: {
-    width: "48%",
-    flexGrow: 1,
+    width: "50%",
+    padding: 5,
   },
 });

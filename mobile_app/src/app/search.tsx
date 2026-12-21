@@ -90,6 +90,6 @@ const styles = StyleSheet.create({
   },
   grid: { padding: 16, paddingBottom: 40 },
   count: { fontFamily: fonts.sans, color: colors.stone, fontSize: 12, marginBottom: 12, letterSpacing: 0.6 },
-  wrap: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
-  item: { width: "48%", flexGrow: 1 },
+  wrap: { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -5 },
+  item: { width: "50%", padding: 5 },
 });
