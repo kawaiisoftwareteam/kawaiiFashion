@@ -1,0 +1,335 @@
+[
+  {
+    "id": "serum",
+    "name": "Rice Ferment Brightening Serum",
+    "category": "Serums & Essences",
+    "brand": "Kome Rituals",
+    "price": 4320,
+    "image": "/products/product_serum.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "kome_toner",
+    "name": "Rice Ferment Refining Toner",
+    "category": "Skincare extras",
+    "brand": "Kome Rituals",
+    "price": 3840,
+    "image": "/products/product_serum.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "cream",
+    "name": "Camellia Nourishing Cream",
+    "category": "Moisturizers & Creams",
+    "brand": "Tsubaki Labs",
+    "price": 5040,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "tsubaki_oil",
+    "name": "Camellia Hair & Body Oil",
+    "category": "Skincare extras",
+    "brand": "Tsubaki Labs",
+    "price": 5520,
+    "image": "/products/product_serum.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "mask",
+    "name": "Matcha Green Tea Clay Mask",
+    "category": "Masks & Treatments",
+    "brand": "Uji Matcha Co.",
+    "price": 4080,
+    "image": "/products/product_mask.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "preorder_eyecream",
+    "name": "Matcha Peptide Eye Cream",
+    "category": "Skincare extras",
+    "brand": "Uji Matcha Co.",
+    "price": 4560,
+    "image": "/products/product_mask.webp",
+    "listing": "Pre-order"
+  },
+  {
+    "id": "cleanser",
+    "name": "Peach Blossom Cleansing Oil",
+    "category": "Cleansers & Balms",
+    "brand": "Momo Glow",
+    "price": 3360,
+    "image": "/products/product_cleanser.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "momo_mask",
+    "name": "Momo Moisture Plumping Mask",
+    "category": "Masks & Treatments",
+    "brand": "Momo Glow",
+    "price": 3600,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "preorder_milk",
+    "name": "Hokkaido Milk Whipped Cream",
+    "category": "Moisturizers & Creams",
+    "brand": "Kome Rituals",
+    "price": 5760,
+    "image": "/products/product_cream.webp",
+    "listing": "Pre-order"
+  },
+  {
+    "id": "upcoming_sakura",
+    "name": "Sakura Soothing Mist",
+    "category": "Skincare extras",
+    "brand": "Momo Glow",
+    "price": 2880,
+    "image": "/products/product_cleanser.webp",
+    "listing": "Upcoming"
+  },
+  {
+    "id": "upcoming_yuzu",
+    "name": "Yuzu Glow Ampoule",
+    "category": "Serums & Essences",
+    "brand": "Kome Rituals",
+    "price": 5400,
+    "image": "/products/product_serum.webp",
+    "listing": "Upcoming"
+  },
+  {
+    "id": "yuzu_lip",
+    "name": "Yuzu Brightening Lip Balm",
+    "category": "Skincare extras",
+    "brand": "Kome Rituals",
+    "price": 2160,
+    "image": "/products/product_cleanser.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "men_matcha_wash",
+    "name": "Uji Matcha Charcoal Wash",
+    "category": "Cleansers & Balms",
+    "brand": "Uji Matcha Co.",
+    "price": 3480,
+    "image": "/products/product_cleanser.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "men_tsubaki_balm",
+    "name": "Tsubaki Men's Shave & Beard Balm",
+    "category": "Moisturizers & Creams",
+    "brand": "Tsubaki Labs",
+    "price": 4200,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "men_kome_matte",
+    "name": "Rice Ferment Matte Moisturizer",
+    "category": "Moisturizers & Creams",
+    "brand": "Kome Rituals",
+    "price": 3840,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "ladies_sakura_serum",
+    "name": "Porcelain Sakura Glow Serum",
+    "category": "Serums & Essences",
+    "brand": "Momo Glow",
+    "price": 5400,
+    "image": "/products/product_serum.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "ladies_tsubaki_cream",
+    "name": "Tsubaki Blossom Anti-Aging Cream",
+    "category": "Moisturizers & Creams",
+    "brand": "Tsubaki Labs",
+    "price": 6960,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "ladies_momo_mask",
+    "name": "Momo Rosewater Hydra-Gel Mask",
+    "category": "Masks & Treatments",
+    "brand": "Momo Glow",
+    "price": 4320,
+    "image": "/products/product_mask.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "baby_oat_wash",
+    "name": "Hokkaido Milk & Oat Baby Wash",
+    "category": "Cleansers & Balms",
+    "brand": "Kome Rituals",
+    "price": 2880,
+    "image": "/products/product_cleanser.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "baby_peach_balm",
+    "name": "Sweet Peach Calming Baby Balm",
+    "category": "Moisturizers & Creams",
+    "brand": "Momo Glow",
+    "price": 2640,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "baby_camellia_lotion",
+    "name": "Camellia Seed Ultra-Soft Baby Lotion",
+    "category": "Moisturizers & Creams",
+    "brand": "Tsubaki Labs",
+    "price": 3120,
+    "image": "/products/product_cream.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "alkaline_fuji_95",
+    "name": "Mt. Fuji Ionized Alkaline Water pH 9.5+",
+    "category": "Alkaline Water",
+    "brand": "Fuji Pure Springs",
+    "price": 2160,
+    "image": "/products/product_alkaline_water.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "alkaline_matcha_bio",
+    "name": "Uji Matcha Bio-Alkaline Infusion",
+    "category": "Alkaline Water",
+    "brand": "Uji Matcha Co.",
+    "price": 2880,
+    "image": "/products/product_alkaline_water.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "alkaline_kochi_ocean",
+    "name": "Kochi Deep Ocean Alkaline Mineral Water",
+    "category": "Alkaline Water",
+    "brand": "Fuji Pure Springs",
+    "price": 2640,
+    "image": "/products/product_alkaline_water.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "fuji_pristine_spring",
+    "name": "Mt. Fuji Pristine Mountain Spring Water",
+    "category": "Drinking Water",
+    "brand": "Fuji Pure Springs",
+    "price": 1920,
+    "image": "/products/product_drinking_water.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "hokkaido_glacier_water",
+    "name": "Hokkaido Snowmelt Glacier Drinking Water",
+    "category": "Drinking Water",
+    "brand": "Fuji Pure Springs",
+    "price": 2280,
+    "image": "/products/product_drinking_water.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "sakura_blossom_spring",
+    "name": "Sakura Blossom Infused Spring Water",
+    "category": "Drinking Water",
+    "brand": "Momo Glow",
+    "price": 2520,
+    "image": "/products/product_drinking_water.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "preorder_hokkaido_sparkling",
+    "name": "Hokkaido Sparkling Alpine Spring Water",
+    "category": "Drinking Water",
+    "brand": "Fuji Pure Springs",
+    "price": 2400,
+    "image": "/products/product_drinking_water.webp",
+    "listing": "Pre-order"
+  },
+  {
+    "id": "matcha_nama_chocolate",
+    "name": "Kyoto Uji Matcha Nama Chocolate Ganache",
+    "category": "Chocolates & Confectionery",
+    "brand": "Uji Matcha Co.",
+    "price": 3360,
+    "image": "/products/product_chocolate.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "hokkaido_dark_truffles",
+    "name": "Hokkaido 72% Dark Cacao Truffles",
+    "category": "Chocolates & Confectionery",
+    "brand": "Hokkaido Cacao",
+    "price": 3120,
+    "image": "/products/product_chocolate.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "momo_ruby_chocolate",
+    "name": "Momo Ruby & White Peach Chocolate Bark",
+    "category": "Chocolates & Confectionery",
+    "brand": "Momo Glow",
+    "price": 2640,
+    "image": "/products/product_chocolate.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "yuzu_dark_chocolate",
+    "name": "Kochi Yuzu & Roasted Dark Cacao Bar",
+    "category": "Chocolates & Confectionery",
+    "brand": "Kome Rituals",
+    "price": 2280,
+    "image": "/products/product_chocolate.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "upcoming_nama_gold",
+    "name": "Kyoto 24K Gold Leaf Dark Nama Ganache",
+    "category": "Chocolates & Confectionery",
+    "brand": "Hokkaido Cacao",
+    "price": 4320,
+    "image": "/products/product_chocolate.webp",
+    "listing": "Upcoming"
+  },
+  {
+    "id": "gadget_nano_steamer",
+    "name": "Mirai Nano-Ionic Facial Hydration Steamer",
+    "category": "Smart Gadgets",
+    "brand": "Mirai Tokyo Tech",
+    "price": 10680,
+    "image": "/products/product_gadget_steamer.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "gadget_ultrasonic_wand",
+    "name": "Mirai Ultrasonic EMS Facial Sculpting Wand",
+    "category": "Smart Gadgets",
+    "brand": "Mirai Tokyo Tech",
+    "price": 14400,
+    "image": "/products/product_gadget_wand.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "gadget_hydrogen_bottle",
+    "name": "Mirai Smart Hydrogen & Alkaline Water Bottle",
+    "category": "Smart Gadgets",
+    "brand": "Mirai Tokyo Tech",
+    "price": 17400,
+    "image": "/products/product_gadget_hydrogen.webp",
+    "listing": "Active"
+  },
+  {
+    "id": "gadget_heated_eye_mask",
+    "name": "ZenFlow Heated Smart Eye Acupressure Mask",
+    "category": "Smart Gadgets",
+    "brand": "Mirai Tokyo Tech",
+    "price": 8160,
+    "image": "/products/product_gadget_steamer.webp",
+    "listing": "Active"
+  }
+]
